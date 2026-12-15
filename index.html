@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundhar | B.Com student who builds small websites</title>
+<meta name="description" content="Sundhara Moorthy M (Sundhar). B.Com final-year student at St. Xavier's College, Palayamkottai. Excel strong. Builds small websites. Boarding for higher studies.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://sundhara-moorthy-m-portfolio.vercel.app">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f5;--sf:#fff;--tx:#0b1f3a;--ac:#e4572e;--acd:#b8401c;--bl:#2f6db5;--mu:#46566e;--ln:#c9d3e0;--r:14px;
+--h:"Archivo Black","Arial Black",Impact,sans-serif;--b:"Space Mono",ui-monospace,Menlo,Consolas,monospace}
+html.night{--bg:#08172c;--sf:#0f2a4d;--tx:#eef1f5;--acd:#f08a6a;--bl:#8db4e6;--mu:#b3c1d6;--ln:#27426b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scrollbar-color:var(--ac) var(--bg)}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.65 var(--b);overflow-x:clip;transition:background .6s,color .6s}
+::-webkit-scrollbar{width:12px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--ac);border:3px solid var(--bg);border-radius:8px}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.05}
+a{color:var(--bl)}
+:focus-visible{outline:3px solid var(--bl);outline-offset:3px;border-radius:4px}
+.sk{position:absolute;left:8px;top:-60px;background:var(--tx);color:var(--bg);padding:12px 16px;z-index:99}.sk:focus{top:8px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:5rem 0;position:relative}
+.cap{font-family:var(--h);font-size:.8rem;letter-spacing:.12em;color:var(--acd)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.4rem;font:700 1rem var(--b);text-decoration:none;border:2px solid var(--tx);border-radius:10px;cursor:pointer;transition:transform .2s;box-shadow:4px 4px 0 var(--tx)}
+.btn:hover{transform:translate(-2px,-2px)}.btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tx)}
+.b1{background:var(--ac);color:#0b1f3a;border-color:#0b1f3a;box-shadow:4px 4px 0 #0b1f3a}.b1:active{box-shadow:0 0 0}
+.b2{background:var(--sf);color:var(--tx)}
+html.night .btn{border-color:var(--tx);box-shadow:4px 4px 0 var(--ac)}
+/* opening */
+#op{position:fixed;inset:0;z-index:100;background:#0b1f3a;display:grid;place-items:center;overflow:hidden;animation:opx .01s 2.45s forwards}
+#op .sl{position:absolute;top:-30%;left:0;width:50vmax;height:160%;background:radial-gradient(ellipse at 50% 55%,rgba(238,241,245,.5),rgba(238,241,245,.12) 45%,transparent 68%);transform:translateX(-60vw) rotate(-12deg);animation:sweep 2.2s ease-in-out forwards;will-change:transform}
+#op .nm{font-family:var(--h);font-size:clamp(2.6rem,13vw,7rem);color:#eef1f5;opacity:0;animation:nm 2.2s ease-out forwards;text-align:center;padding:0 1rem}
+#op .sub{position:absolute;bottom:22%;color:#c9d3e0;font-size:.9rem;opacity:0;animation:nm 2.2s ease-out forwards}
+#op button{position:absolute;right:16px;top:16px;min-height:44px;min-width:88px;background:transparent;color:#eef1f5;border:2px solid #eef1f5;border-radius:10px;font:700 1rem var(--b);cursor:pointer}
+#op button:hover{background:#eef1f5;color:#0b1f3a}
+@keyframes sweep{0%{transform:translateX(-60vw) rotate(-12deg)}70%,100%{transform:translateX(calc(50vw - 25vmax)) rotate(0)}}
+@keyframes nm{0%,45%{opacity:0;transform:scale(.96)}75%,100%{opacity:1;transform:scale(1)}}
+@keyframes opx{to{visibility:hidden;opacity:0}}
+#op.gone{display:none}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.1rem}
+#logo{width:52px;height:52px;border:0;background:var(--tx);border-radius:50%;cursor:pointer;display:grid;place-items:center;transition:transform .25s}
+#logo:hover{transform:rotate(-12deg) scale(1.06)}#logo:active{transform:scale(.92)}
+html.night #logo{background:var(--ac)}
+.nv{display:none;gap:.4rem;background:var(--sf);border:2px solid var(--tx);border-radius:30px;padding:.2rem .5rem}
+.nv a{min-height:44px;display:inline-flex;align-items:center;padding:0 .7rem;color:var(--tx);text-decoration:none;font-weight:700;font-size:.9rem}.nv a:hover{color:var(--acd)}
+@media(min-width:760px){.nv{display:flex}}
+/* hero */
+#hero{min-height:100svh;padding:6rem 0 4rem;display:grid;align-items:center;overflow:hidden;background:linear-gradient(#bcd3ee,#eef1f5 70%)}
+html.night #hero{background:linear-gradient(#050e1c,#0e2c52 80%)}
+.ly{position:absolute;inset:0;pointer-events:none;will-change:transform}
+.ly svg{width:100%;height:100%}
+.cl{animation:drift 40s linear infinite alternate}.cl2{animation-duration:60s}
+@keyframes drift{to{transform:translateX(90px)}}
+.hw{position:relative;z-index:2}
+.pass{display:grid;background:var(--sf);border:2px solid var(--tx);border-radius:var(--r);box-shadow:10px 10px 0 var(--tx);position:relative;transition:transform .6s,opacity .6s}
+html.night .pass{box-shadow:10px 10px 0 var(--ac)}
+.pm{padding:1.4rem 1.4rem 1.6rem}
+.pb{display:flex;justify-content:space-between;align-items:center;border-bottom:2px dashed var(--ln);padding-bottom:.7rem;margin-bottom:1rem;font-size:.8rem;font-weight:700}
+.pb b{font-family:var(--h);color:var(--acd);font-weight:400}
+.nmb{font-size:clamp(3rem,15vw,9rem);color:var(--tx);letter-spacing:-.02em;line-height:.9;margin:.2rem 0 .4rem}
+.nmb span{display:inline-block;transition:transform .25s}.nmb span:hover{transform:translateY(-8px) rotate(-4deg);color:var(--ac)}
+.fl{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem 1rem;margin:1.2rem 0}
+.fl small{display:block;font-size:.72rem;color:var(--mu);font-weight:700}
+.fl strong{font-size:.95rem}
+.rt{display:flex;align-items:center;gap:.6rem;font-family:var(--h);font-size:clamp(1.6rem,7vw,2.6rem);margin:.4rem 0}
+.rt i{flex:1;border-top:3px dashed var(--bl);position:relative;min-width:30px}
+.rt i::after{content:"";position:absolute;right:-4px;top:-9px;border:8px solid transparent;border-left:12px solid var(--bl)}
+.one{font-size:1.1rem;max-width:34ch;margin:.8rem 0 1.4rem;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:1rem}
+.stub{border-top:2px dashed var(--tx);padding:1.2rem 1.4rem;position:relative;display:flex;flex-direction:column;gap:.8rem;transform-origin:top left;transition:transform .9s cubic-bezier(.6,0,.4,1),opacity .9s}
+.stub::before,.stub::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg);border:2px solid var(--tx);clip-path:inset(50% 0 0 0)}
+.stub::before{left:-14px}.stub::after{right:-14px}
+.bar{height:56px;background:repeating-linear-gradient(90deg,var(--tx) 0 2px,transparent 2px 5px,var(--tx) 5px 6px,transparent 6px 10px,var(--tx) 10px 13px,transparent 13px 15px)}
+.tear{background:transparent;color:var(--acd);border:2px dashed var(--acd);border-radius:10px;min-height:48px;font:700 .95rem var(--b);cursor:pointer;transition:transform .2s}
+.tear:hover{transform:rotate(-1.5deg) scale(1.03)}.tear:active{transform:scale(.95)}
+.pass.torn .stub{transform:translate(30px,160px) rotate(14deg);opacity:0;pointer-events:none}
+.ok{display:none;font-weight:700;color:var(--bl)}.pass.torn .ok{display:block}.pass.torn .tear{display:none}
+@media(min-width:860px){.pass{grid-template-columns:1fr 250px}.stub{border-top:0;border-left:2px dashed var(--tx)}
+.stub::before,.stub::after{left:-13px;right:auto;clip-path:inset(0 0 0 50%);top:-13px}.stub::after{top:auto;bottom:-13px}
+.fl{grid-template-columns:repeat(4,1fr)}.pass.torn .stub{transform:translate(160px,40px) rotate(14deg)}}
+.n{display:none}html.night .n{display:inline}html.night .d{display:none}
+/* reveal */
+.js .r{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.js .r.in{opacity:1;transform:none}
+/* about */
+.sec-t{font-size:clamp(2rem,8vw,3.6rem);margin:.3rem 0 2rem}
+.prof{display:grid;gap:1.5rem}
+.card{background:var(--sf);border:2px solid var(--tx);border-radius:var(--r);padding:1.4rem;position:relative}
+.mrz{font-size:.85rem;letter-spacing:.2em;color:var(--mu);word-break:break-all;margin-top:1rem;border-top:2px dashed var(--ln);padding-top:.8rem}
+.prof dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem}.prof dt{color:var(--mu);font-size:.8rem;font-weight:700;padding-top:.2rem}.prof dd{font-weight:700}
+.trio{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.trio span{border:2px solid var(--bl);color:var(--bl);padding:.2rem .9rem;border-radius:30px;font-weight:700}
+@media(min-width:860px){.prof{grid-template-columns:1.2fr 1fr}}
+/* skills */
+.tags{display:grid;gap:2.2rem 1.4rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.tag{background:var(--sf);border:2px solid var(--tx);border-radius:6px 6px 18px 18px;padding:2.6rem 1.2rem 1.2rem;position:relative;transform-origin:50% -20px;transition:transform .4s}
+.tag:hover{transform:rotate(3deg)}.tag:nth-child(2):hover{transform:rotate(-3deg)}
+.tag::before{content:"";position:absolute;top:12px;left:50%;width:18px;height:18px;margin-left:-9px;border:2px solid var(--tx);border-radius:50%;background:var(--bg)}
+.tag::after{content:"";position:absolute;top:-30px;left:50%;height:50px;border-left:3px solid var(--ac)}
+.tag h3{font-size:1.25rem;margin-bottom:.8rem}
+.tag ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tag li{background:var(--bg);border:1px solid var(--ln);padding:.2rem .7rem;border-radius:6px;font-size:.92rem}
+.tag li.top{background:var(--ac);color:#0b1f3a;font-weight:700;border-color:#0b1f3a}
+/* projects */
+.dest{display:grid;gap:2rem}
+.pj{background:var(--sf);border:2px solid var(--tx);border-radius:var(--r);padding:1.5rem;position:relative;transition:transform .3s,box-shadow .3s;box-shadow:0 0 0 var(--tx)}
+.pj:hover{transform:translate(-4px,-6px);box-shadow:8px 10px 0 var(--bl)}
+.pj h3{font-size:1.45rem;margin:.3rem 0 1rem;padding-right:90px}
+.pj p{margin-bottom:.7rem;font-size:.95rem}.pj p b{color:var(--acd)}
+.stamp{position:absolute;right:14px;top:14px;width:84px;height:84px;border:3px double var(--acd);color:var(--acd);border-radius:50%;display:grid;place-items:center;text-align:center;font:400 .7rem/1.1 var(--h);transform:rotate(-14deg);transition:transform .3s}
+.pj:nth-child(even) .stamp{transform:rotate(11deg);color:var(--bl);border-color:var(--bl)}
+.pj:hover .stamp{transform:rotate(0) scale(1.12)}
+.tl{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}.tl span{font-size:.8rem;border:1px solid var(--tx);padding:.1rem .55rem;border-radius:5px}
+.lk{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+@media(min-width:860px){.dest{grid-template-columns:repeat(3,1fr)}}
+/* journey */
+.rte{position:relative;padding-left:2.6rem;border-left:0}
+.rte::before{content:"";position:absolute;left:14px;top:10px;bottom:10px;border-left:3px dashed var(--bl)}
+.st{position:relative;margin-bottom:1.8rem}
+.st .dot{position:absolute;left:-2.6rem;top:0;width:30px;height:30px;border-radius:50%;background:var(--ac);border:3px solid var(--tx);display:grid;place-items:center;font:400 .55rem var(--h);color:#0b1f3a}
+.st h3{font-size:1.2rem;margin:.1rem 0 .3rem}.st .yr{font-weight:700;color:var(--acd);font-size:.85rem}
+.st .card{padding:1rem 1.2rem}
+/* beyond */
+.bag{display:grid;gap:1.5rem;align-items:center}
+.bag svg{width:100%;max-width:300px;justify-self:center;transition:transform .5s}.bag:hover svg{transform:rotate(-5deg)}
+@media(min-width:760px){.bag{grid-template-columns:1fr 1.3fr}}
+/* contact */
+#contact{background:var(--tx);color:#eef1f5;border-radius:28px 28px 0 0}
+#contact .cap{color:#f08a6a}
+.board{background:#071427;border:2px solid #2f6db5;border-radius:10px;padding:1rem;font-size:.95rem;margin:1.5rem 0;display:grid;gap:.4rem}
+.board div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed #27426b;padding-bottom:.3rem}
+.blink{color:#f08a6a;font-weight:700;animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:.25}}
+.links{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.links a{display:flex;flex-direction:column;justify-content:center;min-height:84px;padding:1rem 1.2rem;background:#eef1f5;color:#0b1f3a;text-decoration:none;border-radius:12px;font-weight:700;border:2px dashed #e4572e;transition:transform .25s}
+.links a small{color:#46566e;font-weight:400;word-break:break-all}
+.links a:hover{transform:translateY(-5px) rotate(-1deg)}.links a:active{transform:scale(.97)}
+.links a:focus-visible{outline-color:#f08a6a}
+footer{background:var(--tx);color:#c9d3e0;text-align:center;padding:2.5rem 1rem 3rem}
+footer .bar{width:200px;margin:0 auto 1rem;height:36px;background:repeating-linear-gradient(90deg,#eef1f5 0 2px,transparent 2px 5px,#eef1f5 5px 6px,transparent 6px 10px,#eef1f5 10px 13px,transparent 13px 15px)}
+footer p{max-width:44ch;margin:.3rem auto}
+/* secret */
+#sec{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;visibility:hidden}
+html.night #sec{visibility:visible}
+#sec .pl{position:absolute;top:30%;left:0;width:130px;transform:translateX(-200px);color:#eef1f5}
+html.go #sec .pl{animation:fly 4s ease-in forwards}
+@keyframes fly{to{transform:translateX(120vw) translateY(-60px)}}
+#sec .bn{position:fixed;left:50%;bottom:20px;transform:translate(-50%,160%);background:var(--ac);color:#0b1f3a;border:2px solid #0b1f3a;padding:.8rem 1.2rem;border-radius:12px;font-weight:700;text-align:center;width:min(92vw,420px);pointer-events:auto;transition:transform .6s}
+html.go #sec .bn{transform:translate(-50%,0)}
+#sec button{margin-left:.6rem;min-height:44px;padding:0 .8rem;border:2px solid #0b1f3a;background:#eef1f5;border-radius:8px;font:700 .9rem var(--b);cursor:pointer;color:#0b1f3a}
+@media(prefers-reduced-motion:reduce){
+#op{display:none}*{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+.js .r{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="sk" href="#about">Skip to content</a>
+
+<div id="op" role="dialog" aria-label="Opening animation">
+  <div class="sl"></div>
+  <div class="nm">SUNDHAR</div>
+  <div class="sub">Now boarding.</div>
+  <button type="button" id="skip">Skip</button>
+</div>
+
+<header>
+  <button id="logo" type="button" aria-label="Sundhar monogram. Click five times for a surprise.">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 22c0 3 4 4 7 3s4-4 1-6l-5-3c-3-2-2-6 1-7s7 0 8 3" fill="none" stroke="#eef1f5" stroke-width="3" stroke-linecap="round"/><path d="M18 8l8 14M26 8l-8 14" stroke="#e4572e" stroke-width="3" stroke-linecap="round"/></svg>
+  </button>
+  <nav class="nv" aria-label="Sections">
+    <a href="#about">Profile</a><a href="#skills">Tags</a><a href="#projects">Stamps</a><a href="#journey">Route</a><a href="#contact">Gate</a>
+  </nav>
+</header>
+
+<main>
+<section id="hero" aria-label="Boarding pass">
+  <div class="ly" data-d="8" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><circle cx="930" cy="190" r="84" fill="#e4572e" opacity=".9"/><circle cx="930" cy="190" r="130" fill="none" stroke="#e4572e" stroke-width="2" stroke-dasharray="6 10" opacity=".5"/><g fill="#fff" opacity=".7" class="cl2"><ellipse cx="200" cy="140" rx="130" ry="30"/><ellipse cx="300" cy="120" rx="80" ry="28"/></g></svg></div>
+  <div class="ly" data-d="18" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><g class="cl" fill="#fff"><ellipse cx="760" cy="330" rx="170" ry="34"/><ellipse cx="860" cy="305" rx="90" ry="30"/><ellipse cx="120" cy="420" rx="150" ry="30"/></g><g transform="translate(980 290) rotate(-8)" fill="#0b1f3a"><path d="M0 12c0-8 8-12 24-12h70l-22 24H18C6 24 0 20 0 12z" opacity=".9"/><path d="M50 4L26-34h14l34 38z" fill="#2f6db5"/><path d="M50 22L28 54h14l36-30z" fill="#2f6db5"/><path d="M-60 12h50M-90 12h14" stroke="#2f6db5" stroke-width="3" stroke-dasharray="10 10"/></g></svg></div>
+  <div class="ly" data-d="34" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice"><g fill="#fff"><ellipse cx="80" cy="690" rx="260" ry="70"/><ellipse cx="1120" cy="700" rx="300" ry="80"/></g><path d="M440 700l80-120h160l80 120" fill="none" stroke="#2f6db5" stroke-width="3" stroke-dasharray="14 12" opacity=".6"/></svg></div>
+
+  <div class="wrap hw">
+    <div class="pass" id="pass">
+      <div class="pm">
+        <div class="pb"><b>BOARDING PASS</b><span>CLASS: B.COM · YEAR 3</span></div>
+        <small class="cap">PASSENGER</small>
+        <h1 class="nmb" aria-label="Sundhar"><span>S</span><span>U</span><span>N</span><span>D</span><span>H</span><span>A</span><span>R</span></h1>
+        <div class="rt" aria-label="From Today to Higher Studies"><span>NOW</span><i></i><span>HGS</span></div>
+        <!-- EDIT: sample (one-liner wording, gate and seat are placeholders) -->
+        <p class="one">I build small websites. Fast. Clean. They work.</p>
+        <div class="fl">
+          <div><small>FROM</small><strong>Today</strong></div>
+          <div><small>TO</small><strong>Higher Studies</strong></div>
+          <!-- EDIT: sample -->
+          <div><small>GATE</small><strong>B3</strong></div>
+          <!-- EDIT: sample -->
+          <div><small>SEAT</small><strong><span class="d">21A</span><span class="n">1A First</span></strong></div>
+        </div>
+        <div class="cta"><a class="btn b1" href="#projects">See my work</a><a class="btn b2" href="#contact">Say hi</a></div>
+      </div>
+      <div class="stub">
+        <small class="cap">SUNDHAR / NOW-HGS</small>
+        <div class="bar" aria-hidden="true"></div>
+        <button class="tear" id="tear" type="button">Tear off the stub</button>
+        <p class="ok" role="status">Checked in. Welcome aboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about"><div class="wrap">
+  <p class="cap r">PASSENGER PROFILE</p>
+  <h2 class="sec-t r">Who is flying.</h2>
+  <div class="prof">
+    <div class="card r">
+      <dl>
+        <dt>NAME</dt><dd>Sundhara Moorthy M</dd>
+        <dt>CALLED</dt><dd>Sundhar</dd>
+        <dt>STUDYING</dt><dd>B.Com, 3rd year</dd>
+        <dt>COLLEGE</dt><dd>St. Xavier's College (Autonomous), Palayamkottai, Tirunelveli</dd>
+        <dt>NEXT STOP</dt><dd>Higher studies</dd>
+      </dl>
+      <div class="mrz" aria-hidden="true">P&lt;IND&lt;MOORTHY&lt;&lt;SUNDHARA&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</div>
+    </div>
+    <div class="r">
+      <p>I study commerce. I build for the web. Numbers and pages both need order, and I bring it.</p>
+      <p style="margin-top:.8rem">Friends say three things about me. They are all true.</p>
+      <div class="trio"><span>Calm</span><span>Hardworking</span><span>Kind</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <p class="cap r">BAGGAGE TAGS</p>
+  <h2 class="sec-t r">What I carry.</h2>
+  <div class="tags">
+    <div class="tag r"><h3>Spreadsheets</h3><ul><li class="top">Excel (strongest)</li><!-- EDIT: sample --><li>Pivot tables</li><!-- EDIT: sample --><li>Lookup formulas</li><!-- EDIT: sample --><li>Data cleaning</li></ul></div>
+    <!-- EDIT: sample (whole tag) -->
+    <div class="tag r"><h3>Commerce</h3><ul><li>Accounting basics</li><li>Cost sheets</li><li>Financial statements</li></ul></div>
+    <!-- EDIT: sample (whole tag) -->
+    <div class="tag r"><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>Simple JavaScript</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <p class="cap r">DESTINATION CARDS</p>
+  <h2 class="sec-t r">Places I have shipped.</h2>
+  <div class="dest">
+    <!-- EDIT: sample (project 1) -->
+    <article class="pj r"><div class="stamp" aria-hidden="true">SHIPPED<br>2026</div><p class="cap">DEST: SMALL SHOP</p><h3>Shop Page Builder</h3>
+      <p><b>Problem.</b> A local shop had no online presence.</p><p><b>Built.</b> A one-page site with products, prices and a call button.</p><p><b>Outcome.</b> The owner now shares one link instead of photos.</p>
+      <div class="tl"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="lk" href="#">View project</a> · <a class="lk" href="#">Code</a></article>
+    <!-- EDIT: sample (project 2) -->
+    <article class="pj r"><div class="stamp" aria-hidden="true">CLEARED<br>EXCEL</div><p class="cap">DEST: CLASS BUDGET</p><h3>Expense Tracker Sheet</h3>
+      <p><b>Problem.</b> Club spending lived in scattered notes.</p><p><b>Built.</b> An Excel workbook with monthly pivots and a balance check.</p><p><b>Outcome.</b> Every rupee traceable in seconds.</p>
+      <div class="tl"><span>Excel</span><span>Pivot tables</span><span>Formulas</span></div><a class="lk" href="#">View project</a></article>
+    <!-- EDIT: sample (project 3) -->
+    <article class="pj r"><div class="stamp" aria-hidden="true">LANDED<br>LIVE</div><p class="cap">DEST: COLLEGE EVENT</p><h3>Fest Info Page</h3>
+      <p><b>Problem.</b> Event details were buried in group chats.</p><p><b>Built.</b> A mobile-first page with schedule, venue and contacts.</p><p><b>Outcome.</b> Classmates found answers without asking.</p>
+      <div class="tl"><span>HTML</span><span>CSS</span></div><a class="lk" href="#">View project</a> · <a class="lk" href="#">Code</a></article>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <p class="cap r">FLIGHT ROUTE</p>
+  <h2 class="sec-t r">Stops so far.</h2>
+  <div class="rte">
+    <div class="st r"><span class="dot" aria-hidden="true">TEN</span><div class="card"><span class="yr">Now</span><h3>B.Com, 3rd year</h3><p>St. Xavier's College (Autonomous), Palayamkottai. Commerce core, plus self-taught web.</p></div></div>
+    <!-- EDIT: sample -->
+    <div class="st r"><span class="dot" aria-hidden="true">INT</span><div class="card"><span class="yr">Summer break</span><h3>Intern, local accounts office</h3><p>Entered vouchers. Built an Excel sheet that cut month-end checking time.</p></div></div>
+    <!-- EDIT: sample -->
+    <div class="st r"><span class="dot" aria-hidden="true">CLB</span><div class="card"><span class="yr">Department</span><h3>Commerce association, volunteer</h3><p>Handled event budgets and the sign-up sheet.</p></div></div>
+    <!-- EDIT: sample -->
+    <div class="st r"><span class="dot" aria-hidden="true">ACH</span><div class="card"><span class="yr">Achievement</span><h3>Top scorer, Computer Applications paper</h3><p>Ranked in the top of the class in the department internal exam.</p></div></div>
+    <div class="st r"><span class="dot" aria-hidden="true">HGS</span><div class="card"><span class="yr">Next</span><h3>Higher studies</h3><p>Destination set. Boarding soon.</p></div></div>
+  </div>
+</div></section>
+
+<section id="beyond"><div class="wrap">
+  <p class="cap r">CARRY-ON</p>
+  <h2 class="sec-t r">Beyond code.</h2>
+  <div class="bag r">
+    <svg viewBox="0 0 300 220" role="img" aria-label="Cricket bat, ball and stumps drawn as a carry-on"><rect x="20" y="170" width="260" height="14" rx="7" fill="#0b1f3a"/><g transform="rotate(-24 110 100)"><rect x="95" y="10" width="34" height="120" rx="8" fill="#e4572e" stroke="#0b1f3a" stroke-width="3"/><rect x="104" y="130" width="16" height="60" rx="6" fill="#0b1f3a"/></g><circle cx="215" cy="130" r="26" fill="#e4572e" stroke="#0b1f3a" stroke-width="3"/><path d="M196 118c14 6 24 6 38 0M196 142c14-6 24-6 38 0" fill="none" stroke="#fff" stroke-width="2.5"/><g stroke="#2f6db5" stroke-width="6" stroke-linecap="round"><path d="M250 60v100M266 60v100M282 60v100" transform="translate(-20 0)"/></g></svg>
+    <div><h3 style="font-size:1.6rem;margin-bottom:.7rem">Cricket.</h3><p>I play it. It taught me patience and teamwork. Stay calm under pressure. Back your partner. Finish the over.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <p class="cap">FINAL CALL</p>
+  <h2 class="sec-t">Gate desk. Open now.</h2>
+  <div class="board" aria-hidden="true"><div><span>SUNDHAR</span><span>NOW &gt; HGS</span></div><div><span>STATUS</span><span class="blink">FINAL CALL</span></div></div>
+  <p style="max-width:40ch;margin-bottom:1.5rem">Hiring? Mentoring? Need a small website? Write to me. I reply fast.</p>
+  <div class="links">
+    <a href="mailto:msmoorthy10042007@gmail.com">Email<small>msmoorthy10042007@gmail.com</small></a>
+    <!-- EDIT: sample (add your real LinkedIn link) -->
+    <a href="#">LinkedIn<small>Add your link</small></a>
+    <!-- EDIT: sample (add your real GitHub link) -->
+    <a href="#">GitHub<small>Add your link</small></a>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="bar" aria-hidden="true"></div>
+  <p>Sundhara Moorthy M · <span id="yr">2026</span></p>
+  <p>Built by hand. One file. No tricks.</p>
+</footer>
+
+<div id="sec" aria-live="polite">
+  <svg class="pl" viewBox="0 0 130 50" aria-hidden="true"><path d="M0 22c0-8 8-12 24-12h70l-22 24H18C6 34 0 30 0 22z" fill="currentColor"/><path d="M50 14L30-14h12l30 28z" fill="#e4572e"/><path d="M50 32l-18 28h12l28-26z" fill="#e4572e"/></svg>
+  <div class="bn" role="status">Secret level unlocked. Upgraded to First Class, seat 1A.<button type="button" id="exit">Exit</button></div>
+</div>
+
+<script>
+(function(){
+var d=document,h=d.documentElement;h.classList.add('js');
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var op=d.getElementById('op');
+function endOp(){op.classList.add('gone')}
+d.getElementById('skip').onclick=endOp;
+if(rm)endOp();else setTimeout(endOp,2500);
+d.getElementById('yr').textContent=new Date().getFullYear();
+// reveal
+var els=d.querySelectorAll('.r');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
+else els.forEach(function(e){e.classList.add('in')});
+// parallax
+var ly=d.querySelectorAll('.ly'),mx=0,sy=0,tk=false;
+function ps(){tk=false;ly.forEach(function(l){var k=+l.dataset.d;l.style.transform='translate3d('+(mx*k).toFixed(1)+'px,'+(sy*k*.15).toFixed(1)+'px,0)'})}
+function rq(){if(!tk){tk=true;requestAnimationFrame(ps)}}
+if(!rm){addEventListener('scroll',function(){sy=Math.min(scrollY,800);rq()},{passive:true});
+addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5)*-1;rq()},{passive:true})}
+// tear
+d.getElementById('tear').onclick=function(){d.getElementById('pass').classList.add('torn')};
+// secret
+var sec=false,seq=[38,38,40,40,37,39,37,39,66,65],pos=0,clicks=0,ct;
+function unlock(){if(sec)return;sec=true;h.classList.add('night');h.classList.remove('go');void h.offsetWidth;h.classList.add('go')}
+function lock(){sec=false;h.classList.remove('night','go')}
+d.getElementById('exit').onclick=lock;
+addEventListener('keydown',function(e){if(e.keyCode===27&&sec){lock();return}
+pos=(e.keyCode===seq[pos])?pos+1:(e.keyCode===seq[0]?1:0);if(pos===seq.length){pos=0;unlock()}});
+d.getElementById('logo').onclick=function(){clicks++;clearTimeout(ct);ct=setTimeout(function(){clicks=0},1200);if(clicks>=5){clicks=0;unlock()}};
+})();
+</script>
+</body>
+</html>
